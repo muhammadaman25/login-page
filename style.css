@@ -1,0 +1,39 @@
+body{
+    text-align: center;
+     background-color: rgb(212, 41, 41);
+    align-items: center;
+    justify-content: center;
+}
+.sign_page{
+    background: white;
+            padding: 30px;
+            width: 300px;
+            border-radius: 10px;
+            box-shadow: 0 0 10px rgba(0,0,0,0.2); 
+}
+h2{
+    color: blue;
+   margin-top: 40px;
+   
+}
+input{
+    height:30px ;
+    width: 300px;
+    margin-top: 30px;
+    border-radius: 5px;
+
+}
+.sign_page button{
+    width: 100%;
+    padding: 10px;
+    color: blue;
+    font-size: 16px;
+    cursor: pointer;
+    border: none;
+
+}
+.sign_page button:hover{
+    background-color: rgb(166, 166, 201);
+}
+
+
